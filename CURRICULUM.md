@@ -1,9 +1,9 @@
 # Curriculum (each day builds on the previous ones)
 
-1. Classes & the object model: attributes, instance vs class state, `__repr__`/`__eq__`/`__hash__`
+1. Classes & the object model: attributes, instance vs class state, `__repr__`/`__eq__`/`__hash__` (done: Day 001)
 2. Properties, descriptors & encapsulation (done: Day 002)
-3. Inheritance, `super()`, MRO, composition vs inheritance
-4. Dunder methods for containers & operators (`__len__`, `__getitem__`, `__add__`, ...)
+3. Inheritance, `super()`, MRO, composition vs inheritance (Day 003)
+4. Dunder methods for containers & operators (`__len__`, `__getitem__`, `__add__`, ...) (Day 004)
 5. Iterators & generators (building on custom containers)
 6. Dataclasses & type hints
 7. Context managers & decorators
